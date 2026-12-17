@@ -323,17 +323,3 @@ Signify is built with the help of:
 
 ---
 
-## 👥 Contributors
-
-| Name                | GitHub                                       | LinkedIn                                                                 |
-| ------------------- | -------------------------------------------- | ------------------------------------------------------------------------ |
-| **Beshoy Karam**    | [@beshoy1612](https://github.com/beshoy1612) | [beshoy-karam](https://www.linkedin.com/in/beshoy-karam)                 |
-| **Mohamed Mokhtar** | [@Mo5tar2005](https://github.com/Mo5tar2005) | [mohamed-mokhtar](https://www.linkedin.com/in/mohamed-mokhtar-881347401) |
-| **Youssef Saad**    | [@Usf132](https://github.com/Usf132)         | [youssef-saad-dev](https://www.linkedin.com/in/youssef-saad-dev)         |
-| **Yusuf Mustafa**   | [@Draken4-4](https://github.com/Draken4-4)   | [yusuf-mustafa](https://www.linkedin.com/in/yusuf-mustafa-aa7188352)     |
-
----
-
-## 📄 License
-
-Licensed under the [MIT License](LICENSE).
